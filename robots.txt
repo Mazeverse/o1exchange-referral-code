@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://o1exchange-referral-code.vercel.app/sitemap.xml
